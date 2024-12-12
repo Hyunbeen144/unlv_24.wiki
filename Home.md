@@ -25,7 +25,7 @@ The Altum-PT supports the following bands for data capture:
 SSID: Includes the sensor name and serial number (e.g., AltumPT-XXXXXX).
 1. Password: The default password for the Wi-Fi access point is: micasense
 1. Open a web browser and navigate to the sensor’s settings page by typing: http://192.168.10.254
-
+![image](https://github.com/user-attachments/assets/10533064-cd8e-4b13-8097-ca7a927cf638)
 
 ## Data Handling and Outputs
 Captured images and data are bundled into sets, often containing location metadata.
@@ -52,6 +52,8 @@ Demonstrates how numerical data in the file translates into color-coded images.
 Examples
 Example code is included in the repository to help users understand the basic functionality.
 
+![image](https://github.com/user-attachments/assets/8cee6f8e-a7d8-4ab2-b863-08ee55dce9f6)
+
 ## 2. convert2rgb
 Overview
 The convert2rgb script reads three individual band images (e.g., red, green, and blue) from Altum PT image files and merges them into a single RGB image.
@@ -61,6 +63,8 @@ Alignment (align version):
 The aligned version of the script identifies feature points in each image and automatically aligns the three bands. This accounts for minor differences in the camera lens positions, ensuring that the output matches the accuracy of the main camera.
 Results
 Example output images for both standard and aligned versions are included for reference.
+![RGB_image](https://github.com/user-attachments/assets/77cdddb5-9a3b-4bda-9691-ed33089b409b)
+
 
 ## 3. get_histogram
 Overview
@@ -78,6 +82,9 @@ The script provides histograms for specified image coordinates based on input fr
 * Column Pixel Plot: Pixel values along the specified column.
 * If any of the provided indices exceed the image dimensions, an error message is displayed.
 
+![Figure_1](https://github.com/user-attachments/assets/01819569-c4b8-40bf-85f2-d0f682c52f3a)
+
+
 ### sys.argv Version
 
 `python get_histogram_sys.py <row> <column> <file_path>`
@@ -85,11 +92,9 @@ The script provides histograms for specified image coordinates based on input fr
 ### argparse Version
 `python get_histogram_argparse.py --row <row> --column <column> --file_path <file_path>`
 
-
 row: Index of the row to visualize pixel values.
 column: Index of the column to visualize pixel values.
 file_path: Path to the image file to analyze.
-
 
 
 ## 4. Sources
